@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
+public class Administrador extends Persona {
 
-public class Administrador {
+    public Administrador(String id, String nombre) {
+        super(id, nombre);
+    }
 }
